@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecowanderlust - ecoturismo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            background-color:#efd7fb ;
+            scroll-behavior: smooth;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+           .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+         .nav-menu a {
+            text-decoration: none;
+            color: #333;
+            transition: color 0.3s ease;
+            font-weight: 500;
+        }
+        
+        .nav-menu a:hover {
+            color: #4CAF50;
+        }
+        .section {
+    min-height: 100vh;
+    padding: 100px 0 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.section-content {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 3rem;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 900px;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: #2c5530;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.section-logo {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(45deg, #4CAF50, #8BC34A);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.8rem;
+}
+
+        .info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.info-card {
+    background: #f4e2ff;
+    padding: 1.5rem;
+    border-radius: 15px;
+    border-left: 4px solid #d187ff;
+}
+
+.info-card h3 {
+    color: black;
+    margin-bottom: 0,7rem;
+    font-size: 1.6rem;
+}
+
+.info-card p {
+    color: black;
+    line-height: 1.8;
+}
+</style>
+<body>
+     <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo">
+                    <div class="logo-icon"><img src="logo.jpeg" alt="logo" height="65px" width="65px"></div>
+                    Ecowanderlust
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="quienessomos.html">Quiénes Somos</a></li>
+                    <li><a href="mercado.html">Mercado</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="financiero.html">Plan Financiero</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+ <section id="quienessomos" class="section">
+        <div class="container">
+            <div class="section-content">
+                <h2 class="section-title">
+                    <div class="section-logo">🌿</div>
+                    Quiénes Somos
+                </h2>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h3>🎯 Misión</h3>
+                        <p>Brindar experiencias ecoturísticas que promuevan la conservación del medio ambiente, el desarrollo sostenible y la formación de valores, integrando a la comunidad y a los visitantes en actividades responsables que fortalezcan la conexión con la naturaleza.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>🔮 Visión</h3>
+                        <p>Ser un grupo de referencia en ecoturismo escolar y comunitario para el año [año meta, ej. 2030], reconocido por la calidad de sus servicios, la innovación en sus propuestas y el impacto positivo en la preservación ambiental y social de nuestro entorno</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>⚡ Objetivos</h3>
+                        <p>• Fomentar la educación ambiental a través de actividades ecoturísticas vivenciales.<br>
+                        • Promover el turismo sostenible que respete la biodiversidad y la cultura local.<br>
+                        • Fortalecer el aprendizaje técnico de los estudiantes mediante la práctica empresarial.<br>
+                        • Contribuir al desarrollo comunitario, creando oportunidades de integración y conciencia ecológica.
+                        • Innovar en experiencias turísticas, generando propuestas atractivas y responsables para diferentes públicos.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>📖 Historia</h3>
+                        <p>Nuestro origen está ligado al deseo de promover experiencias turísticas responsables que valoren la riqueza ambiental y cultural de nuestra región, mientras fortalecemos el emprendimiento y la formación integral de los estudiantes.
+                            Hoy, somos un equipo comprometido en ofrecer alternativas de turismo sostenible, donde cada actividad combina educación, conciencia ambiental y disfrute.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </body>
+    </html>

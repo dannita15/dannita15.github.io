@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecowanderlust - ecoturismo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            background-color:#efd7fb ;
+            scroll-behavior: smooth;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header y Navegación */
+        .header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #EBE0F2;
+        }
+        
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            margin-right: 10px;
+            background: linear-gradient(45deg, #4CAF50, #8BC34A);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+        }
+        
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+         .nav-menu a {
+            text-decoration: none;
+            color: #333;
+            transition: color 0.3s ease;
+            font-weight: 500;
+        }
+        
+        .nav-menu a:hover {
+            color: #d187ff;
+        }
+        
+        /* Secciones */
+        .section {
+            min-height: 100vh;
+            padding: 100px 0 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .section:nth-child(even) {
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        .section-content {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 3rem;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 900px;
+            text-align: center;
+        }
+        
+        .section-title {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            color: #2c5530;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+        }
+        
+        .section-logo {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(45deg, #4CAF50, #8BC34A);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.8rem;
+        }
+        .info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.info-card {
+    background: #f4e2ff;
+    padding: 1.5rem;
+    border-radius: 15px;
+    border-left: 4px solid #d187ff;
+}
+
+.info-card h3 {
+    color: black;
+    margin-bottom: 0,7rem;
+    font-size: 1.6rem;
+}
+
+.info-card p {
+    color: black;
+    line-height: 1.8;
+}
+    </style>
+<body>
+        <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo">
+                    <div class="logo-icon"><img src="logo.jpeg" alt="logo" height="65px" width="65px"></div>
+                    Ecowanderlust
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="quienessomos.html">Quiénes Somos</a></li>
+                    <li><a href="mercado.html">Mercado</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="financiero.html">Plan Financiero</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+ <section id="mercado" class="section">
+        <div class="container">
+            <div class="section-content">
+                <h2 class="section-title">
+                    <div class="section-logo">🌿</div>
+                    Nuestro Mercado
+                </h2>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h3>👥 Público Objetivo</h3>
+                        <p>•Estudiantes de colegios y universidades: Jóvenes interesados en aprender, compartir y vivir experiencias de integración.<br>
+                        • Parejas: Personas que buscan escapadas románticas y de conexión emocional en la naturaleza.<br>
+                        • Familias: Padres e hijos que desean pasar un día diferente con actividades seguras y educativas.<br>
+                        • Amantes de la naturaleza y el bienestar personal: Personas que buscan espacios de introspección, calma y autocuidado. <br>
+                        • Dueños de mascotas: Personas que desean compartir experiencias al aire libre con sus animales de compañía.<br>
+                        • ITuristas nacionales e internacionales: Visitantes que quieren conocer Colombia desde un enfoque sostenible y auténtico.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>💎 Propuesta de Valor</h3>
+                        <p>Prestamos un servicio a las personas que estén interesadas en conocer lugares por descubrir de Colombia de sitios naturales poco reconocidos, con una gran biodiversidad de especies. nos gustaría que las demás personas conocieran estos maravillosos ecosistemas, esto se hace con el fin de que las personas promuevan el bienestar del medio ambiente, con unos precios accesibles, nos interesa el bienestar de nuestros clientes, promoviéndoles un seguro clínico, cualquiera de nuestros planes incluye un guía turístico, si el usuario lo desea.  
+                            Queremos clientes felices con nuestro trabajo, deseamos que conozcan diferentes culturas con distintos tipos de actividades como, yoga, meditación, haciendo una conexión más a profundidad con la naturaleza. </p>
+                    </div>
+                         <div class="info-card">
+                        <h3>🌟 Diferenciadores</h3>
+                        <p>• Turismo responsable con actividades de conservación<br>
+                        • Diversidad de experiencias personalizadas<br>
+                        • Precios justos y accesibles<br>
+                        • Identidad 100% colombiana<br>
+                        • Enfoque vivencial con talleres y dinámicas<br>
+                        • Impacto social y desarrollo comunitario</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </body>

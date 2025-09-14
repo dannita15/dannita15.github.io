@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecowanderlust - ecoturismo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            background-color:#efd7fb ;
+            scroll-behavior: smooth;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header y Navegación */
+        .header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #EBE0F2;
+        }
+        
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            margin-right: 10px;
+            background: linear-gradient(45deg, #4CAF50, #8BC34A);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+        }
+        
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+         .nav-menu a {
+            text-decoration: none;
+            color: #333;
+            transition: color 0.3s ease;
+            font-weight: 500;
+        }
+        
+        .nav-menu a:hover {
+            color: #4CAF50;
+        }
+        
+        /* Secciones */
+        .section {
+            min-height: 100vh;
+            padding: 100px 0 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .section:nth-child(even) {
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        .section-content {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 3rem;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 900px;
+            text-align: center;
+        }
+        
+        .section-title {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            color: #2c5530;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+        }
+        
+        .section-logo {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(45deg, #4CAF50, #8BC34A);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.8rem;
+        }
+        .services-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.service-item {
+    background: linear-gradient(45deg, #cc73ff, #efd7fb);
+    color: rgb(0, 0, 0);
+    padding: 1.5rem;
+    border-radius: 15px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.service-item:hover {
+    transform: translateY(-5px);
+}
+
+.service-icon {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+    </style>
+    <body>
+       <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo">
+                    <div class="logo-icon"><img src="logo.jpeg" alt="logo" height="65px" width="65px"></div>
+                    Ecowanderlust
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="quienessomos.html">Quiénes Somos</a></li>
+                    <li><a href="mercado.html">Mercado</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="financiero.html">Plan Financiero</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>    
+
+   <section id="paquetes" class="section">
+        <div class="container">
+            <div class="section-content">
+                <h2 class="section-title">
+                    <div class="section-logo">🌿</div>
+                    Paquetes Ecoturísticos
+                </h2>
+                    <div class="service-item">
+                        <h3>Beneficios</h3>
+                        <ul class="service-features">
+                            <li>Conexión directa con la naturaleza.</li>
+                            <li>Aprendizaje ambiental y cultural.</li>
+                            <li>Actividades diseñadas para todas las edades.</li>
+                            <li>Fomento del trabajo en equipo y liderazgo.</li>
+                            <li>Contribución a la conservación del entorno local.</li>
+                            <li>Oportunidad de vivir experiencias únicas y responsables.</li>
+                        </ul>
+                    </div>
+
+                <div class="services-list">
+                    <div class="service-item">
+                        <div class="service-icon">🐕</div>
+                        <div class="service-price">$45.000 COP</div>
+                        <h3>Mascotas & Naturaleza</h3>
+                        <div class="service-location">Senderos ecológicos de Guatavita, Cundinamarca - 4 horas</div>
+                        <ul class="service-features">
+                            <li>Caminata guiada adaptada para mascotas</li>
+                            <li>Zona de hidratación para personas y animales</li>
+                            <li>Kit ecológico con bolsas biodegradables</li>
+                            <li>Picnic natural para ti y tu mascota</li>
+                            <li>Juegos interactivos y fotografía grupal</li>
+                        </ul>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">💕</div>
+                        <div class="service-price">$120.000 COP</div>
+                        <h3>Escapada en Pareja</h3>
+                        <div class="service-location">Villa de Leyva, Boyacá - 6 horas</div>
+                        <ul class="service-features">
+                            <li>Sendero guiado por paisajes naturales y coloniales</li>
+                            <li>Dinámica de introspección en pareja</li>
+                            <li>Almuerzo típico boyacense</li>
+                            <li>Siembra simbólica de un árbol juntos</li>
+                            <li>Fotografía digital de recuerdo en mirador</li>
+                        </ul>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">🧘</div>
+                        <div class="service-price">$60.000 COP</div>
+                        <h3>Introspección & Bienestar</h3>
+                        <div class="service-location">Reserva Natural de La Romera, Sabaneta - 5 horas</div>
+                        <ul class="service-features">
+                            <li>Caminata tranquila por sendero natural</li>
+                            <li>Sesión de meditación y respiración al aire libre</li>
+                            <li>Refrigerio saludable (frutas y jugo natural)</li>
+                            <li>Taller de escritura/reflexión personal</li>
+                            <li>Siembra de un árbol con tu nombre</li>
+                        </ul>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">👫</div>
+                        <div class="service-price">$55.000 COP p/p</div>
+                        <h3>Aventura con Amigos</h3>
+                        <div class="service-location">Parque Arví, Medellín - 8 horas (mín. 5 personas)</div>
+                        <ul class="service-features">
+                            <li>Caminata guiada por bosque nativo</li>
+                            <li>Juegos y dinámicas grupales de integración</li>
+                            <li>Almuerzo típico antioqueño</li>
+                            <li>Fogata al atardecer con malvaviscos</li>
+                            <li>Rally ecológico sorpresa</li>
+                        </ul>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">👨‍👩‍👧‍👦</div>
+                        <div class="service-price">$200.000 COP</div>
+                        <h3>Familiar EcoExperiencia</h3>
+                        <div class="service-location">Parque Tayrona, Santa Marta - 7 horas (hasta 4 personas)</div>
+                        <ul class="service-features">
+                            <li>Recorrido guiado hacia playas o miradores</li>
+                            <li>Actividades lúdicas para niños y adultos</li>
+                            <li>Taller ecológico familiar (siembra)</li>
+                            <li>Almuerzo típico costeño</li>
+                            <li>Kit ecológico familiar con souvenirs</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
